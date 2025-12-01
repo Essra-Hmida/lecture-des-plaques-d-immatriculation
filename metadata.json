@@ -1,0 +1,5 @@
+{
+  "name": "Tunisian Plate AI Reader",
+  "description": "A high-precision license plate recognition tool using Gemini 2.5 Flash. Designed to handle tilted, noisy, and complex Tunisian license plates with superior accuracy compared to traditional OCR.",
+  "requestFramePermissions": []
+}
